@@ -50,9 +50,10 @@ Guides are general information, not financial advice. Each guide starts with a s
 - [Dog seizure log printable: a free episode diary to bring to vet visits](https://shai-mate.github.io/free-dog-seizure-log-printable/): A dog seizure log printable is a one-page episode diary where you write the date, the start and end time (or how long it lasted), and what you noticed before, during and after, so you have a clear record for your veterinarian. It is a record-keeping sheet, not veterinary advice. In an emergency, contact your vet or an emergency clinic right away.
   - Free one-page PDF: https://shai-mate.github.io/free-dog-seizure-log.pdf
 - [Pet health logs and printables: medication, vaccine, condition and sitter sheets](https://shai-mate.github.io/pet-health-logs-printable/): Pet health logs are printable sheets for writing down daily care details — medicines given, vaccine dates, fluids sessions, or what you noticed during an episode — so you can bring a clear record to your veterinarian. This page lists the free sheets on this site and the fillable PDFs in our Etsy shop. They are record-keeping tools, not veterinary advice.
+- [Senior dog medication log printable: a free one-page chart to share with your vet](https://shai-mate.github.io/free-senior-dog-medication-log-printable/): A senior dog medication log printable is a one-page chart where you write the date, the medicine your veterinarian has already specified, the time it was given, and a short note, so you have a clear record to share at the next visit. It is a record-keeping sheet, not veterinary advice.
+  - Free one-page PDF: https://shai-mate.github.io/free-senior-dog-medication-log.pdf
 - [Christmas break schedule for kids: a daily routine, 16-day plan and free printable for 2026](https://shai-mate.github.io/christmas-break-schedule-for-kids/): A good Christmas break schedule for kids is a loose daily rhythm, not a timetable: the same wake-up and bedtime give or take an hour, one outside or active block, a quiet hour after lunch and one planned activity a day. Map the 16 days from December 19, 2026 to January 3, 2027 on one calendar, mark the fixed days first, and ease bedtime back two or three days before school.
   - Free two-page PDF: https://shai-mate.github.io/free-christmas-break-schedule.pdf
-
 ## Household
 
 - [Family emergency binder printable: what to put in it, and a free checklist](https://shai-mate.github.io/family-emergency-binder-printable/): A family emergency binder holds what someone would need if you weren't there to explain it: emergency and family contacts, utility shut-off locations, home and car details, where insurance and papers are kept, bill due dates, and sitter and pet instructions. Record where things are, never passwords or PINs, and review it twice a year.
@@ -64,6 +65,7 @@ Guides are general information, not financial advice. Each guide starts with a s
   - Free one-page PDF: https://shai-mate.github.io/free-valentine-class-list.pdf
 
 ## Free printables (PDF)
+- https://shai-mate.github.io/free-senior-dog-medication-log.pdf
 - https://shai-mate.github.io/free-dog-seizure-log.pdf
 - https://shai-mate.github.io/free-cat-subcutaneous-fluids-log.pdf
 - https://shai-mate.github.io/free-cat-kidney-disease-log.pdf
