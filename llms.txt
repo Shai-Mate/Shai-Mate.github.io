@@ -34,6 +34,8 @@ Guides are general information, not financial advice. Each guide starts with a s
   - Free two-page PDF: https://shai-mate.github.io/free-christmas-countdown-chain.pdf
 - [2027 habit tracker printable: a free yearly tracker, a monthly page and how to set it up](https://shai-mate.github.io/2027-habit-tracker-printable/): A 2027 habit tracker printable is a grid with one box for every day of the year that you tick each day you do a habit. 2027 has 365 days, starts on a Friday and has 104 weekend days. Start with one to three small habits and total the ticks at the end of each month.
   - Free two-page PDF: https://shai-mate.github.io/free-2027-habit-tracker.pdf
+- [New year's resolution worksheet printable: turn 2027 resolutions into goals you can check (free PDF)](https://shai-mate.github.io/new-years-resolution-worksheet-printable/): A new year's resolution worksheet turns a vague wish into a plan on one page: write up to three resolutions, rewrite each one as a specific goal with a number and a deadline, note why it matters, choose a first step for the week of January 4 to January 10, 2027, and mark a short check-in on the last Sunday of every month, starting January 31.
+  - Free one-page PDF: https://shai-mate.github.io/free-2027-new-years-resolution-worksheet.pdf
 - [Christmas Eve checklist printable: a parents' to-do list by time of day, a kids' checklist and a free 2026 PDF](https://shai-mate.github.io/christmas-eve-checklist-printable/): A Christmas Eve checklist splits the day into two lists: a short parents' to-do list by time of day (last groceries, wrapping, the table, stockings and a final house check) and a kids' list of small traditions to tick off. Christmas Eve 2026 is a Thursday, so most of the big jobs can move to the weekend before.
   - Free two-page PDF: https://shai-mate.github.io/free-christmas-eve-checklist.pdf
 - [Christmas gifts for service providers: who to thank, how much to give and a free 2026 gift and tip list](https://shai-mate.github.io/christmas-gifts-for-service-providers/): Start with the people who help you every week or month: babysitter, house cleaner, hairdresser, daycare educators, bus driver, dog walker. A common rule in Canadian etiquette guides is about the cost of one visit for people you pay per visit, one evening's pay for a regular babysitter, and a small $10-25 gift for people you don't pay directly. A short handwritten note matters more than the amount.
@@ -54,6 +56,7 @@ Guides are general information, not financial advice. Each guide starts with a s
   - Free one-page PDF: https://shai-mate.github.io/free-senior-dog-medication-log.pdf
 - [Christmas break schedule for kids: a daily routine, 16-day plan and free printable for 2026](https://shai-mate.github.io/christmas-break-schedule-for-kids/): A good Christmas break schedule for kids is a loose daily rhythm, not a timetable: the same wake-up and bedtime give or take an hour, one outside or active block, a quiet hour after lunch and one planned activity a day. Map the 16 days from December 19, 2026 to January 3, 2027 on one calendar, mark the fixed days first, and ease bedtime back two or three days before school.
   - Free two-page PDF: https://shai-mate.github.io/free-christmas-break-schedule.pdf
+
 ## Household
 
 - [Family emergency binder printable: what to put in it, and a free checklist](https://shai-mate.github.io/family-emergency-binder-printable/): A family emergency binder holds what someone would need if you weren't there to explain it: emergency and family contacts, utility shut-off locations, home and car details, where insurance and papers are kept, bill due dates, and sitter and pet instructions. Record where things are, never passwords or PINs, and review it twice a year.
@@ -65,6 +68,7 @@ Guides are general information, not financial advice. Each guide starts with a s
   - Free one-page PDF: https://shai-mate.github.io/free-valentine-class-list.pdf
 
 ## Free printables (PDF)
+- https://shai-mate.github.io/free-2027-new-years-resolution-worksheet.pdf
 - https://shai-mate.github.io/free-senior-dog-medication-log.pdf
 - https://shai-mate.github.io/free-dog-seizure-log.pdf
 - https://shai-mate.github.io/free-cat-subcutaneous-fluids-log.pdf
