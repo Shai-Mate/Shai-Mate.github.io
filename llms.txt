@@ -54,6 +54,22 @@ Guides are general information, not financial advice. Each guide starts with a s
 - [Pet health logs and printables: medication, vaccine, condition and sitter sheets](https://shai-mate.github.io/pet-health-logs-printable/): Pet health logs are printable sheets for writing down daily care details — medicines given, vaccine dates, fluids sessions, or what you noticed during an episode — so you can bring a clear record to your veterinarian. This page lists the free sheets on this site and the fillable PDFs in our Etsy shop. They are record-keeping tools, not veterinary advice.
 - [Senior dog medication log printable: a free one-page chart to share with your vet](https://shai-mate.github.io/free-senior-dog-medication-log-printable/): A senior dog medication log printable is a one-page chart where you write the date, the medicine your veterinarian has already specified, the time it was given, and a short note, so you have a clear record to share at the next visit. It is a record-keeping sheet, not veterinary advice.
   - Free one-page PDF: https://shai-mate.github.io/free-senior-dog-medication-log.pdf
+- [Cat urinary and bladder log printable: a free one-page litter box and water sheet to share with your vet](https://shai-mate.github.io/free-cat-urinary-bladder-log-printable/): A cat urinary and bladder log printable is a one-page daily sheet where you write litter box visits, urine notes in your own words, water, food and what changed at home, so you have a simple timeline to share with your veterinarian. It is a record-keeping sheet, not veterinary advice.
+  - Free one-page PDF: https://shai-mate.github.io/free-cat-urinary-bladder-log.pdf
+- [Cat asthma breathing log printable: a free cough and episode diary to bring to vet visits](https://shai-mate.github.io/free-cat-asthma-breathing-log-printable/): A cat asthma breathing log printable is a one-page episode diary where you write the date, the time, how long a cough or wheeze episode lasted, what was going on nearby and any inhaler use your veterinarian directed, so you have a clear record to share at the next visit. It is a record-keeping sheet, not veterinary advice.
+  - Free one-page PDF: https://shai-mate.github.io/free-cat-asthma-breathing-log.pdf
+- [Dog heart disease breathing rate log printable: a free one-page sheet to share with your vet](https://shai-mate.github.io/free-dog-heart-breathing-rate-log-printable/): A dog breathing rate log printable is a one-page sheet where you write each resting breath count the way your veterinarian showed you to take it, along with the time, cough and energy notes and medicine times, so you have a clear record to share at every recheck. It is a record-keeping sheet, not veterinary advice, and it does not say what any count means.
+  - Free one-page PDF: https://shai-mate.github.io/free-dog-heart-breathing-rate-log.pdf
+- [Dog pancreatitis food and symptom log printable: a free one-page meal sheet to share with your vet](https://shai-mate.github.io/free-dog-pancreatitis-food-log-printable/): A dog pancreatitis food and symptom log printable is a one-page sheet where you write each meal, exactly what was given and how much, appetite, any vomiting or stool notes, and a short note, so you have a clear record to share with your veterinarian. It is a record-keeping sheet, not veterinary advice.
+  - Free one-page PDF: https://shai-mate.github.io/free-dog-pancreatitis-food-log.pdf
+- [Cat IBD digestive log printable: a free one-page daily sheet to share with your vet](https://shai-mate.github.io/free-cat-ibd-digestive-log-printable/): A cat IBD digestive log printable is a one-page daily sheet where you write appetite, stool, any vomiting, what food was given and a short note, so you have a clear timeline to share with your veterinarian. It is a record-keeping sheet, not veterinary advice.
+  - Free one-page PDF: https://shai-mate.github.io/free-cat-ibd-digestive-log.pdf
+- [Dog allergy itch and skin log printable: a free one-page daily sheet to share with your vet](https://shai-mate.github.io/free-dog-allergy-itch-skin-log-printable/): A dog allergy itch and skin log printable is a one-page daily sheet where you write an itch score on a scale you define, what your dog ate, where you walked or what changed, and a short note, so you have a clear timeline to share with your veterinarian. It is a record-keeping sheet, not veterinary advice.
+  - Free one-page PDF: https://shai-mate.github.io/free-dog-allergy-itch-skin-log.pdf
+- [Cat post-surgery recovery log printable: a free one-page daily sheet to share with your vet](https://shai-mate.github.io/free-cat-post-surgery-recovery-log-printable/): A cat post-surgery recovery log printable is a one-page daily sheet where you write the medicine times your veterinarian gave you, how the incision looked in your own words, appetite, and litter box use, so you have a clear record to share at the follow-up visit. It is a record-keeping sheet, not veterinary advice.
+  - Free one-page PDF: https://shai-mate.github.io/free-cat-post-surgery-recovery-log.pdf
+- [Dog post-surgery recovery log printable: a free one-page daily sheet to share with your vet](https://shai-mate.github.io/free-dog-post-surgery-recovery-log-printable/): A dog post-surgery recovery log printable is a one-page daily sheet where you write the medicine times your veterinarian gave you, how the incision looked in your own words, appetite, and rest and activity, so you have a clear record to share at the follow-up visit. It is a record-keeping sheet, not veterinary advice.
+  - Free one-page PDF: https://shai-mate.github.io/free-dog-post-surgery-recovery-log.pdf
 - [Dog Cushing's log printable: a free one-page daily chart to share with your vet](https://shai-mate.github.io/free-dog-cushings-log-printable/): A dog Cushing's log printable is a one-page daily chart where you write thirst, appetite, panting, the medicine your veterinarian has already specified, and a short note, so you have a clear record to share at the next visit. It is a record-keeping sheet, not veterinary advice.
   - Free one-page PDF: https://shai-mate.github.io/free-dog-cushings-log.pdf
 - [Cat hyperthyroid log printable: a free one-page medication chart to share with your vet](https://shai-mate.github.io/free-cat-hyperthyroid-log-printable/): A cat hyperthyroid log printable is a one-page chart where you write the date, the medicine your veterinarian has already specified, the time it was given, and a short note, so you have a clear record to share at the next visit. It is a record-keeping sheet, not veterinary advice.
@@ -81,6 +97,14 @@ Guides are general information, not financial advice. Each guide starts with a s
 
 ## Free printables (PDF)
 - https://shai-mate.github.io/free-2027-new-years-resolution-worksheet.pdf
+- https://shai-mate.github.io/free-cat-urinary-bladder-log.pdf
+- https://shai-mate.github.io/free-cat-asthma-breathing-log.pdf
+- https://shai-mate.github.io/free-dog-heart-breathing-rate-log.pdf
+- https://shai-mate.github.io/free-dog-pancreatitis-food-log.pdf
+- https://shai-mate.github.io/free-cat-ibd-digestive-log.pdf
+- https://shai-mate.github.io/free-dog-allergy-itch-skin-log.pdf
+- https://shai-mate.github.io/free-cat-post-surgery-recovery-log.pdf
+- https://shai-mate.github.io/free-dog-post-surgery-recovery-log.pdf
 - https://shai-mate.github.io/free-dog-cushings-log.pdf
 - https://shai-mate.github.io/free-cat-hyperthyroid-log.pdf
 - https://shai-mate.github.io/free-dog-arthritis-mobility-log.pdf
