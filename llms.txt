@@ -105,6 +105,8 @@ Guides are general information, not financial advice. Each guide starts with a s
 
 ## Household
 
+- [Car maintenance log printable: what to record, a worked cost-per-km example and a free service log sheet](https://shai-mate.github.io/car-maintenance-log-printable/): A car maintenance log is one running record of everything done to your car: the date, odometer reading, work done, shop or DIY, cost and when it is next due. Copy the service intervals from your owner manual once, write every visit the day it happens, and keep the receipts in the same folder. Add fill-ups and the monthly totals and the same log tells you what the car really costs per kilometre.
+  - Free one-page PDF: https://shai-mate.github.io/free-car-service-log.pdf
 - [Family emergency binder printable: what to put in it, and a free checklist](https://shai-mate.github.io/family-emergency-binder-printable/): A family emergency binder holds what someone would need if you weren't there to explain it: emergency and family contacts, utility shut-off locations, home and car details, where insurance and papers are kept, bill due dates, and sitter and pet instructions. Record where things are, never passwords or PINs, and review it twice a year.
   - Free one-page PDF: https://shai-mate.github.io/free-emergency-binder-checklist.pdf
 
