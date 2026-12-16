@@ -10,6 +10,8 @@ Guides are general information, not financial advice. Each guide starts with a s
 
 ## Money guides
 
+- [Tax organizer printable: a 2026 tax document checklist, slip dates and a free tracker](https://shai-mate.github.io/tax-organizer-printable/): A tax organizer is one folder plus a few pages that collect every slip and receipt for the year before you file. For the 2026 tax year in Canada, most slips are due to you by Monday, March 1, 2027, T3 slips by Wednesday, March 31, and the return is due Friday, April 30 (Tuesday, June 15 if you or your partner were self-employed, but any balance owing is still due Apr 30). Tick slips off as they arrive and file once the list is complete.
+  - Free one-page PDF: https://shai-mate.github.io/free-2026-tax-slip-tracker.pdf
 - [Paycheck budget printable: how to budget by paycheck, a worked biweekly example and a free one-cheque sheet](https://shai-mate.github.io/paycheck-budget-printable/): A paycheck budget plans one cheque at a time instead of one month at a time. Write the pay date and the next payday, list every bill due before the next cheque arrives, fund savings, then split what is left between groceries and spending until nothing is unassigned. Biweekly pay usually needs one fix: move part of the rent to the earlier cheque so both carry a similar load.
   - Free one-page PDF: https://shai-mate.github.io/free-paycheck-budget-worksheet.pdf
 - [How to make a monthly budget (with a real example in CAD and USD)](https://shai-mate.github.io/how-to-make-a-monthly-budget/): To make a monthly budget, write down your take-home pay for the month, list your fixed bills, then give every remaining dollar a job (groceries and day-to-day spending, debt payments, savings) until income minus everything equals zero. Use the smallest normal month of pay you can count on, not your best month. Then track what you actually spend for 30 days and adjust, because the first version is always wrong somewhere.
@@ -26,7 +28,7 @@ Guides are general information, not financial advice. Each guide starts with a s
   - Free one-page PDF: https://shai-mate.github.io/free-52-week-savings-challenge-2027.pdf
 - [2026 year in review printable: 12 reflection questions, a kids' version and a free PDF](https://shai-mate.github.io/year-in-review-printable/): A year in review printable is a one- or two-page sheet where you look back on the year before setting new goals: best moments, wins, lessons, people you're grateful for and a 1-to-5 rating for each area of life. Fill it in during the quiet days between Christmas and New Year's, then turn one lesson into a 2027 goal.
   - Free two-page PDF: https://shai-mate.github.io/free-2026-year-in-review.pdf
-- [Cyber Week printables sale and a free holiday shopping list printable](https://shai-mate.github.io/cyber-week-printables-sale/): A holiday shopping list printable is a page where you write each person, a gift idea, a budget and where you'll buy it, then tick it off as bought and wrapped. Fill it in before Black Friday (November 27) and Cyber Monday (November 30) so you shop your list, not the sale banners. Our free 2-page version is below, and every LedgerLeaf printable is 50% off on Etsy until December 15, 2026.
+- [Cyber Week printables sale and a free holiday shopping list printable](https://shai-mate.github.io/cyber-week-printables-sale/): A holiday shopping list printable is a page where you write each person, a gift idea, a budget and where you'll buy it, then tick it off as bought and wrapped. Fill it in before Black Friday (November 27) and Cyber Monday (November 30) so you shop your list, not the sale banners. Our free 2-page version is below, with every LedgerLeaf printable family and its current price.
   - Free two-page PDF: https://shai-mate.github.io/free-holiday-shopping-list.pdf
 - [Christmas food shopping list printable: a grocery list by aisle, a 2026 shopping timeline and a baking plan](https://shai-mate.github.io/christmas-food-shopping-list-printable/): A Christmas food shopping list printable is a list of every ingredient for the holiday meals, grouped by store aisle, with a buy-by date for each group. Shop shelf-stable and baking items about two weeks ahead, frozen items a week ahead, and fresh food two or three days before Christmas, which falls on a Friday in 2026.
   - Free two-page PDF: https://shai-mate.github.io/free-christmas-food-shopping-list.pdf
@@ -158,6 +160,7 @@ Guides are general information, not financial advice. Each guide starts with a s
   - Free PDF: https://shai-mate.github.io/free-daily-planner-page.pdf
 
 ## Free printables (PDF)
+- https://shai-mate.github.io/free-2026-tax-slip-tracker.pdf
 - https://shai-mate.github.io/free-valentine-tags-from-the-dog.pdf
 - https://shai-mate.github.io/free-pet-medication-week-at-a-glance.pdf (pet medication and appointment week at a glance, US Letter; A4: https://shai-mate.github.io/free-pet-medication-week-at-a-glance-a4.pdf)
 - https://shai-mate.github.io/free-2027-mini-calendar-january-february.pdf
