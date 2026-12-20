@@ -128,6 +128,8 @@ Guides are general information, not financial advice. Each guide starts with a s
   - Free one-page PDF: https://shai-mate.github.io/free-valentine-tags-from-the-dog.pdf
 
 ## New Year 2027 planning
+- [Monthly goals printable: how to set, track and review goals each month, with a free monthly goals sheet](https://shai-mate.github.io/monthly-goals-printable/): A monthly goals printable is a one-page sheet for the one to three things you want to get done this month: each goal with a way to measure it and a first step, the actions for each week, and a short review at the end of the month. Set the new month's goals on the last Sunday of the month before, and review them on the last Sunday of the month.
+  - Free one-page PDF: https://shai-mate.github.io/free-monthly-goals-sheet.pdf
 - [Student planner printable: how to plan a spring 2027 semester, with a free weekly planner PDF](https://shai-mate.github.io/student-planner-printable/): A student planner printable is a set of pages for classes, assignments, exams and grades that you print and fill in by hand or type into. To plan a new semester, copy every due date and exam from each course outline onto one calendar on day one, block study time around your fixed classes each week, and work backward from each due date and exam date.
   - Free one-page PDF: https://shai-mate.github.io/free-student-weekly-planner.pdf
 - [Sunday reset checklist printable: a one-hour weekly routine, 2027 quarterly dates and a free PDF](https://shai-mate.github.io/sunday-reset-checklist-printable/): A Sunday reset checklist is a short, repeatable one-hour routine that brings the house back to zero and maps out the week ahead before Monday starts. Split the hour into four blocks: 20 minutes for the house, 15 minutes for laundry and linens, 15 minutes to review the calendar and choose your top three priorities, and 10 minutes to plan dinners and prep one thing for Monday.
@@ -166,6 +168,7 @@ Guides are general information, not financial advice. Each guide starts with a s
   - Free PDF: https://shai-mate.github.io/free-daily-planner-page.pdf
 
 ## Free printables (PDF)
+- https://shai-mate.github.io/free-monthly-goals-sheet.pdf
 - https://shai-mate.github.io/free-student-weekly-planner.pdf
 - https://shai-mate.github.io/free-sunday-reset-checklist.pdf
 - https://shai-mate.github.io/free-perpetual-birthday-calendar.pdf
