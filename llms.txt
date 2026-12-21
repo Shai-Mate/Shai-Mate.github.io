@@ -48,6 +48,8 @@ Guides are general information, not financial advice. Each guide starts with a s
   - Free two-page PDF: https://shai-mate.github.io/free-christmas-wish-list.pdf
 
 ## Pet care
+- [Horse health record printable: what to keep in a horse record book, with a free one-page record sheet](https://shai-mate.github.io/horse-health-record-printable/): A horse health record printable is a set of pages, or one record sheet, where you write down a horse's details and care team, the dates of farrier, dental, deworming, vaccination and vet visits with the next due date as scheduled by your vet, daily feeding and turnout notes, and questions for the next visit. Keeping it in one binder lets owners, barn staff and sitters see what was done and what is next.
+  - Free one-page PDF: https://shai-mate.github.io/free-horse-health-record-sheet.pdf
 
 - [Cat kidney disease log printable: a free one-page sheet for fluids, appetite and weight](https://shai-mate.github.io/free-cat-kidney-disease-log-printable/): A cat kidney disease log printable is a one-page sheet where you write down the daily details your veterinarian has asked you to note — fluids given, medicines given, appetite, water and weekly weight — so you can bring a clear record to the next visit. It is a record-keeping sheet, not veterinary advice.
   - Free one-page PDF: https://shai-mate.github.io/free-cat-kidney-disease-log.pdf
@@ -168,6 +170,7 @@ Guides are general information, not financial advice. Each guide starts with a s
   - Free PDF: https://shai-mate.github.io/free-daily-planner-page.pdf
 
 ## Free printables (PDF)
+- https://shai-mate.github.io/free-horse-health-record-sheet.pdf
 - https://shai-mate.github.io/free-monthly-goals-sheet.pdf
 - https://shai-mate.github.io/free-student-weekly-planner.pdf
 - https://shai-mate.github.io/free-sunday-reset-checklist.pdf
