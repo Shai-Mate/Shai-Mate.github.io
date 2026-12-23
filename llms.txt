@@ -48,6 +48,10 @@ Guides are general information, not financial advice. Each guide starts with a s
   - Free two-page PDF: https://shai-mate.github.io/free-christmas-wish-list.pdf
 
 ## Pet care
+- [Aquarium maintenance log printable: what to write in a fish tank log, with a free one-page log sheet](https://shai-mate.github.io/aquarium-maintenance-log-printable/): An aquarium maintenance log is a set of pages, or one log sheet, where you write down the tank's details and care contacts, water test readings and water changes, feeding and fish observation notes, filter and equipment care with the next due date, and questions for the fish store, aquarium service or aquatic vet. Keeping it in one place makes the tank's history easy to compare over time.
+  - Free one-page PDF: https://shai-mate.github.io/free-aquarium-maintenance-log.pdf
+- [Chicken record keeping printable: what to write in a backyard flock record book, with a free one-page record sheet](https://shai-mate.github.io/chicken-record-keeping-printable/): A chicken record keeping printable is a set of pages, or one record sheet, where you write down the flock's details and the care team, the daily egg count with feed, water and observation notes, coop cleaning and chores, vaccination and deworming dates with the next due date as scheduled by your vet, and questions for the next vet visit. Keeping it in one binder lets everyone in the household who helps with the flock see what was done and what is next.
+  - Free one-page PDF: https://shai-mate.github.io/free-chicken-record-sheet.pdf
 - [Goat record keeping printable: what to write in a goat record book, with a free one-page record sheet](https://shai-mate.github.io/goat-record-keeping-printable/): A goat record keeping printable is a set of pages, or one record sheet, where you write down each goat's details and the care team, daily feed and observation notes, hoof trim dates, deworming and vaccination dates with the next due date as scheduled by your vet, kidding notes, and questions for the next vet visit. Keeping it in one binder lets family members and barn help see what was done and what is next.
   - Free one-page PDF: https://shai-mate.github.io/free-goat-record-sheet.pdf
 - [Horse health record printable: what to keep in a horse record book, with a free one-page record sheet](https://shai-mate.github.io/horse-health-record-printable/): A horse health record printable is a set of pages, or one record sheet, where you write down a horse's details and care team, the dates of farrier, dental, deworming, vaccination and vet visits with the next due date as scheduled by your vet, daily feeding and turnout notes, and questions for the next visit. Keeping it in one binder lets owners, barn staff and sitters see what was done and what is next.
@@ -172,6 +176,8 @@ Guides are general information, not financial advice. Each guide starts with a s
   - Free PDF: https://shai-mate.github.io/free-daily-planner-page.pdf
 
 ## Free printables (PDF)
+- https://shai-mate.github.io/free-aquarium-maintenance-log.pdf
+- https://shai-mate.github.io/free-chicken-record-sheet.pdf
 - https://shai-mate.github.io/free-goat-record-sheet.pdf
 - https://shai-mate.github.io/free-horse-health-record-sheet.pdf
 - https://shai-mate.github.io/free-monthly-goals-sheet.pdf
