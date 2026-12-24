@@ -48,6 +48,8 @@ Guides are general information, not financial advice. Each guide starts with a s
   - Free two-page PDF: https://shai-mate.github.io/free-christmas-wish-list.pdf
 
 ## Pet care
+- [Sheep record keeping printable: what to write in a sheep record book, with a free one-page record sheet](https://shai-mate.github.io/sheep-record-keeping-printable/): A sheep record keeping printable is a set of pages, or one record sheet, where you write down the flock's details and the care team, daily feed, hay, water and mineral notes with observations, hoof trim and shearing dates, vaccination, deworming and lambing notes with the next due date as scheduled by your vet, and questions for the next vet visit. Keeping it in one binder lets everyone who helps with the flock, family members and farm help, see what was done and what is coming up.
+  - Free one-page PDF: https://shai-mate.github.io/free-sheep-record-sheet.pdf
 - [Aquarium maintenance log printable: what to write in a fish tank log, with a free one-page log sheet](https://shai-mate.github.io/aquarium-maintenance-log-printable/): An aquarium maintenance log is a set of pages, or one log sheet, where you write down the tank's details and care contacts, water test readings and water changes, feeding and fish observation notes, filter and equipment care with the next due date, and questions for the fish store, aquarium service or aquatic vet. Keeping it in one place makes the tank's history easy to compare over time.
   - Free one-page PDF: https://shai-mate.github.io/free-aquarium-maintenance-log.pdf
 - [Chicken record keeping printable: what to write in a backyard flock record book, with a free one-page record sheet](https://shai-mate.github.io/chicken-record-keeping-printable/): A chicken record keeping printable is a set of pages, or one record sheet, where you write down the flock's details and the care team, the daily egg count with feed, water and observation notes, coop cleaning and chores, vaccination and deworming dates with the next due date as scheduled by your vet, and questions for the next vet visit. Keeping it in one binder lets everyone in the household who helps with the flock see what was done and what is next.
@@ -176,6 +178,7 @@ Guides are general information, not financial advice. Each guide starts with a s
   - Free PDF: https://shai-mate.github.io/free-daily-planner-page.pdf
 
 ## Free printables (PDF)
+- https://shai-mate.github.io/free-sheep-record-sheet.pdf
 - https://shai-mate.github.io/free-aquarium-maintenance-log.pdf
 - https://shai-mate.github.io/free-chicken-record-sheet.pdf
 - https://shai-mate.github.io/free-goat-record-sheet.pdf
